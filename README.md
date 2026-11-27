@@ -7,7 +7,7 @@ An interactive, single-page study app for practicing Calculus I integration rule
 
 ## Getting started
 
-1. Download [`Calculus_I_Integration_Quiz_v4.html`](Calculus_I_Integration_Quiz_v4.html) from this repository.
+1. Download [`index.html`](index.html) from this repository.
 2. Open the HTML file in a modern web browser (Safari, Chrome, Firefox, or Edge).
 3. Select a topic and question mode, write your answer, and click **Check answer** or press **Enter**.
 
