@@ -3,7 +3,12 @@
 **MAT140 Calculus I Quiz App — Midlands Technical College**  
 Cengage WebAssign Section 5 review and exam preparation
 
+<img width="446" alt="image" src="https://github.com/user-attachments/assets/1a1ee82c-f87a-41c1-af76-af00f2c007e6" />
+
+
 An interactive, single-page study app for practicing Calculus I integration rules, exponential and logarithmic derivatives, exponent laws, and logarithm laws. The app emphasizes memorization, mnemonic hints, and mathematical pattern recognition through randomized, written-answer questions rather than multiple choice.
+
+Link to live app: https://realityexpander.github.io/MAT140-Quiz-App-Integration-Derivatives-Logarithms-Exponents/
 
 ## Getting started
 
