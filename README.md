@@ -28,7 +28,7 @@ No installation, build process, account, or server is required. An internet conn
 - Optional extra practice for missed rules and optional enforcement of `+C` for indefinite integrals.
 - Expandable study sheet with formulas, memory phrases, and an illustrated logarithm-to-exponential mnemonic.
 - Light and dark themes with blue and yellow feedback colors.
-- ChatGPT chat that generated the app: https://chatgpt.com/share/6b1e0134-ee70-83e9-9be2-6fdb600d1952
+- ChatGPT chat that generated the app: https://chatgpt.com/share/6b22e774-d594-83ea-b410-2f77ed8efdcf
 
 ## Topics covered
 
