@@ -29,6 +29,7 @@ No installation, build process, account, or server is required. An internet conn
 - Expandable study sheet with formulas, memory phrases, and an illustrated logarithm-to-exponential mnemonic.
 - Light and dark themes with blue and yellow feedback colors.
 - ChatGPT chat that generated the app: https://chatgpt.com/share/6b22e774-d594-83ea-b410-2f77ed8efdcf
+- Dev link for conversation: https://chatgpt.com/g/g-p-6aa6dd2188ec8191871204bd636ff63f-mat-140-calculus-i-stuff/c/6b08d07c-e5b0-83ea-8670-ab54127fb55c
 
 ## Topics covered
 
